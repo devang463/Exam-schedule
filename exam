@@ -1,0 +1,13 @@
+<html>
+<head>
+<h2> my first web page </h2>
+<p id="demo"></p>
+<p id="demo1"></p>
+<script>
+edcument.get element by id("demo")
+inner.html=5+6;
+document.write("this is my first javascript program");
+document.get element by id("demo1").inner html="hello";
+</script>
+</body>
+</html>
